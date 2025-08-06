@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Configurateur PC</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🖥️ Configurateur PC</h1>
+    </header>
+    <main>
+        <section class="form-section">
+            <label for="budget">💰 Budget (€) :</label>
+            <input type="number" id="budget" placeholder="Ex: 800">
+
+            <label for="site">🛒 Site marchand :</label>
+            <select id="site">
+                <option value="amazon">Amazon</option>
+                <option value="ldlc">LDLC</option>
+                <option value="topachat">TopAchat</option>
+            </select>
+
+            <button onclick="genererConfig()">Trouver ma config</button>
+        </section>
+
+        <section id="resultat">
+            <h2>🧩 Configuration recommandée</h2>
+            <ul id="config-list"></ul>
+        </section>
+    </main>
+    <footer>
+        <p>🔧 Site créé par Mathis - Données locales simulées</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

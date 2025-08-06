@@ -1,0 +1,98 @@
+{
+    "amazon": [
+        {
+            "type": "Processeur",
+            "nom": "Ryzen 5 5500",
+            "prix": 110
+        },
+        {
+            "type": "Carte Graphique",
+            "nom": "RX 6600",
+            "prix": 190
+        },
+        {
+            "type": "RAM",
+            "nom": "16 Go DDR4",
+            "prix": 50
+        },
+        {
+            "type": "Stockage",
+            "nom": "SSD 500 Go",
+            "prix": 45
+        },
+        {
+            "type": "Alimentation",
+            "nom": "550W Bronze",
+            "prix": 50
+        },
+        {
+            "type": "Bo\u00eetier",
+            "nom": "ATX Noir",
+            "prix": 45
+        }
+    ],
+    "ldlc": [
+        {
+            "type": "Processeur",
+            "nom": "Intel i3-12100F",
+            "prix": 120
+        },
+        {
+            "type": "Carte Graphique",
+            "nom": "GTX 1660 Super",
+            "prix": 200
+        },
+        {
+            "type": "RAM",
+            "nom": "16 Go DDR4",
+            "prix": 60
+        },
+        {
+            "type": "Stockage",
+            "nom": "SSD 480 Go",
+            "prix": 50
+        },
+        {
+            "type": "Alimentation",
+            "nom": "500W LDLC",
+            "prix": 55
+        },
+        {
+            "type": "Bo\u00eetier",
+            "nom": "Bo\u00eetier moyen tour",
+            "prix": 50
+        }
+    ],
+    "topachat": [
+        {
+            "type": "Processeur",
+            "nom": "Ryzen 3 4100",
+            "prix": 85
+        },
+        {
+            "type": "Carte Graphique",
+            "nom": "RX 6500 XT",
+            "prix": 170
+        },
+        {
+            "type": "RAM",
+            "nom": "16 Go DDR4",
+            "prix": 55
+        },
+        {
+            "type": "Stockage",
+            "nom": "SSD 1 To",
+            "prix": 65
+        },
+        {
+            "type": "Alimentation",
+            "nom": "500W TopAchat",
+            "prix": 50
+        },
+        {
+            "type": "Bo\u00eetier",
+            "nom": "Bo\u00eetier ATX",
+            "prix": 50
+        }
+    ]
+}
